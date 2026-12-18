@@ -1,0 +1,20 @@
+{
+  "errorTitle": "Something went wrong",
+  "errorDescription": "We could not load this page right now. Please try again.",
+  "notFoundTitle": "Page not found",
+  "notFoundDescription": "The page you are looking for might have been moved or removed.",
+  "badRequestTitle": "Invalid request",
+  "badRequestDescription": "This request could not be processed. Please review and try again.",
+  "unauthorizedTitle": "Sign-in required",
+  "unauthorizedDescription": "Your session has expired or you need to sign in to view this page.",
+  "forbiddenTitle": "Access denied",
+  "forbiddenDescription": "You do not have permission to view this page.",
+  "timeoutTitle": "Request timed out",
+  "timeoutDescription": "The store took too long to respond. Please try again shortly.",
+  "rateLimitTitle": "Too many requests",
+  "rateLimitDescription": "Please wait a moment before trying again.",
+  "unavailableTitle": "Store temporarily unavailable",
+  "unavailableDescription": "We could not reach the server. Check your internet connection and retry.",
+  "updateTitle": "Store update available",
+  "updateDescription": "A newer version of Velora Store is ready. Reload the page to continue."
+}

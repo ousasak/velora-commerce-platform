@@ -1,0 +1,33 @@
+import {
+  BarChart3,
+  Boxes,
+  FolderTree,
+  LayoutDashboard,
+  Megaphone,
+  MessageSquareQuote,
+  Package,
+  PanelsTopLeft,
+  Settings,
+  ShoppingCart,
+  Tag,
+  TicketPercent,
+  UserCog,
+  Users,
+} from "lucide-react";
+
+export const NAV_ICONS = {
+  dashboard: LayoutDashboard,
+  products: Package,
+  categories: FolderTree,
+  brands: Tag,
+  inventory: Boxes,
+  orders: ShoppingCart,
+  coupons: TicketPercent,
+  reviews: MessageSquareQuote,
+  customers: Users,
+  reports: BarChart3,
+  activities: Megaphone,
+  "site-settings": PanelsTopLeft,
+  settings: Settings,
+  users: UserCog,
+} as const;

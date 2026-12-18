@@ -1,0 +1,27 @@
+{
+  "name": "velora-store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Velora Store e-commerce monorepo — user frontend, admin frontend, and Laravel API",
+  "scripts": {
+    "dev": "node scripts/dev-runner.mjs dev",
+    "dev:all": "node scripts/dev-runner.mjs dev:all",
+    "dev:user": "node scripts/dev-runner.mjs user",
+    "dev:storefront": "node scripts/dev-runner.mjs user",
+    "dev:admin": "node scripts/dev-runner.mjs admin",
+    "dev:api": "node scripts/dev-runner.mjs api",
+    "setup": "node scripts/dev-runner.mjs setup",
+    "install:all": "node scripts/dev-runner.mjs install",
+    "db:migrate": "node scripts/dev-runner.mjs artisan migrate",
+    "db:seed": "node scripts/dev-runner.mjs artisan db:seed --class=LocalDevSeeder",
+    "db:seed:full": "node scripts/dev-runner.mjs artisan db:seed",
+    "test:api": "node scripts/dev-runner.mjs artisan test",
+    "build:user": "npm --prefix user-frontend run build",
+    "build:admin": "npm --prefix admin-frontend run build",
+    "lint:user": "npm --prefix user-frontend run lint",
+    "lint:admin": "npm --prefix admin-frontend run lint"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
